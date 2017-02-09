@@ -154,7 +154,7 @@ Hello, guys!
 </html>
 ```
 
-### Other responses:
+## Other responses:
 
 | Code | Description |
 | ---- | --------- |

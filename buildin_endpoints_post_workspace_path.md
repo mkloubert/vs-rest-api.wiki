@@ -10,7 +10,7 @@ If the file exists, an error is returned.
 
 Request:
 
-```
+```http
 POST /api/workspace/test.html
 
 <html>

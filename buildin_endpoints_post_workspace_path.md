@@ -22,6 +22,7 @@ Possible response:
 
 ```http
 Content-type: application/json; charset=utf-8
+X-vscode-restapi-type: file
 Content-encoding: gzip
 X-Vscode-Restapi: 1.0.0
 Date: Thu, 09 Feb 2017 21:11:57 GMT

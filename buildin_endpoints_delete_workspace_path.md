@@ -32,4 +32,5 @@ Transfer-Encoding: chunked
 
 | Code | Description |
 | ---- | --------- |
-| `404` | Item does not exist or user has no right to delete it.  |
+| `403` | User has no right to delete the item.  |
+| `404` | Item does not exist.  |

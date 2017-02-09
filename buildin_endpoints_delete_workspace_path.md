@@ -1,4 +1,4 @@
-[[Home]] >> [[Endpoints|Home#apiworkspace-]] >> [DELETE] /api/workspace/{path}
+[[Home]] >> [[Build-in endpoints|Home#build-in-endpoints-]] >> [DELETE] /api/workspace/{path}
 
 # [DELETE] /api/workspace/{path}
 

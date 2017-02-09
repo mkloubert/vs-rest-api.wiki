@@ -4,6 +4,8 @@
 
 Creates a new file inside the workspace.
 
+If the file exists, an error is returned.
+
 ## Example
 
 Request:

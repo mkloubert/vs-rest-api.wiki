@@ -1,4 +1,4 @@
-[[Home]] >> [[Endpoints|Home#apiworkspace-]] >> [PUT] /api/workspace/{path}
+[[Home]] >> [[Build-in endpoints|Home#build-in-endpoints-]] >> [PUT] /api/workspace/{path}
 
 # [PUT] /api/workspace/{path}
 

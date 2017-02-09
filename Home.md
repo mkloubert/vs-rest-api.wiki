@@ -17,5 +17,5 @@ Accesses or manipulates resources, like files or folders, inside the current wor
 | Method | Path | Description |
 | ---- | --------- | --------- |
 | GET | [[/api/workspace(/{path})|buildin_endpoints_get_workspace_path]] | Lists a directory or returns the content of a file inside the workspace. |
-| POST | [[/api/workspace/{path}|buildin_endpoints_post_workspace_path]] | Saves the submitted content to an existing file inside the workspace. |
+| POST | [[/api/workspace/{path}|buildin_endpoints_post_workspace_path]] | Creates a new file inside the workspace. |
 | PUT | [[/api/workspace/{path}|buildin_endpoints_put_workspace_path]] | Saves the submitted content to a file inside the workspace. |

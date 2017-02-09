@@ -8,6 +8,6 @@
 
 | Name | Description |
 | ---- | --------- |
-| [workspace](#workspace-) | Accesses resources, like files or folders, inside the current workspace.  |
+| [/api/workspace](#workspace-) | Accesses resources, like files or folders, inside the current workspace.  |
 
-#### workspace [[&uarr;](#endpoints-)]
+#### /api/workspace [[&uarr;](#endpoints-)]

@@ -8,6 +8,10 @@
 
 | Name | Description |
 | ---- | --------- |
-| [/api/workspace](#workspace-) | Accesses resources, like files or folders, inside the current workspace.  |
+| [/api/workspace](#apiworkspace-) | Accesses resources, like files or folders, inside the current workspace.  |
 
 #### /api/workspace [[&uarr;](#endpoints-)]
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| GET | /api/workspace[/{path}] | Lists a directory or returns the content of a file inside the workspace. |

@@ -2,9 +2,9 @@
 
 ## Table of contents
 
-1. [Endpoints](#endpoints-)
+1. [Build-in endpoints](#build-in-endpoints-)
 
-### Endpoints [[&uarr;](#table-of-contents)]
+### Build-in endpoints [[&uarr;](#table-of-contents)]
 
 | Name | Description |
 | ---- | --------- |

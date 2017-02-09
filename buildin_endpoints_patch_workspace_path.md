@@ -1,4 +1,4 @@
-[[Home]] >> [[Endpoints|Home#apiworkspace-]] >> [PATCH] /api/workspace/{path}
+[[Home]] >> [[Build-in endpoints|Home#build-in-endpoints-]] >> [PATCH] /api/workspace/{path}
 
 # [PATCH] /api/workspace/{path}
 

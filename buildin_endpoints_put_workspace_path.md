@@ -10,7 +10,7 @@ If the file does not exist, it is created, otherwise overwritten.
 
 Request:
 
-```
+```http
 PUT /api/workspace/test.html
 
 <html>

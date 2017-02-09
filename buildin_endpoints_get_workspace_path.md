@@ -10,7 +10,7 @@ Lists a directory or returns the content of a file inside the workspace.
 
 Request:
 
-```
+```http
 GET /api/workspace
 ```
 
@@ -153,3 +153,9 @@ Transfer-Encoding: chunked
 Hello, guys!
 </html>
 ```
+
+### Other responses:
+
+| Code | Description |
+| ---- | --------- |
+| `404` | Item does not exist.  |

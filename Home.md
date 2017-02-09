@@ -16,6 +16,7 @@ Accesses or manipulates resources, like files or folders, inside the current wor
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
+| DELETE | [[/api/workspace/{path}|buildin_endpoints_delete_workspace_path]] | Deletes a file or folder inside the workspace. |
 | GET | [[/api/workspace(/{path})|buildin_endpoints_get_workspace_path]] | Lists a directory or returns the content of a file inside the workspace. |
 | PATCH | [[/api/workspace/{path}|buildin_endpoints_patch_workspace_path]] | Updates an existing file inside the workspace. |
 | POST | [[/api/workspace/{path}|buildin_endpoints_post_workspace_path]] | Creates a new file inside the workspace. |

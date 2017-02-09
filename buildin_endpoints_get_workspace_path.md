@@ -1,4 +1,4 @@
-[[Home]] >> [[Endpoints|Home#apiworkspace-]] >> /api/workspace(/{path})
+[[Home]] >> [[Endpoints|Home#apiworkspace-]] >> [GET] /api/workspace(/{path})
 
 # [GET] /api/workspace(/{path})
 

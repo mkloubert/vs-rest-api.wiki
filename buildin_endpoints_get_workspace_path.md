@@ -82,7 +82,7 @@ Transfer-Encoding: chunked
 
 Request:
 
-```
+```http
 GET /api/workspace/myResources
 ```
 
@@ -135,7 +135,7 @@ Transfer-Encoding: chunked
 
 Request:
 
-```
+```http
 GET /api/workspace/test.html
 ```
 

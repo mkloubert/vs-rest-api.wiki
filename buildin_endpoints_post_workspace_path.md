@@ -1,0 +1,51 @@
+[[Home]] >> [[Endpoints|Home#apiworkspace-]] >> [POST] /api/workspace/{path}
+
+# [POST] /api/workspace/{path}
+
+Creates a new file inside the workspace.
+
+## Example
+
+Request:
+
+```
+POST /api/workspace/test.html
+
+<html>
+This is the content of the new file.
+</html>
+```
+
+Possible response:
+
+```http
+Content-type: application/json; charset=utf-8
+Content-encoding: gzip
+X-Vscode-Restapi: 1.0.0
+Date: Thu, 09 Feb 2017 21:11:57 GMT
+Connection: keep-alive
+Transfer-Encoding: chunked
+
+{
+    "code": 0,
+    "data": {
+        "creationTime": "2017-02-09T21:11:57.250Z",
+        "lastChangeTime": "2017-02-09T21:11:57.251Z",
+        "lastModifiedTime": "2017-02-09T21:11:57.251Z",
+        "mime": "text/html",
+        "name": "test.html",
+        "path": "/api/workspace/test.html",
+        "size": 51,
+        "type": "file",
+        "openPath": "/api/editor/test.html"
+    }
+}
+```
+
+### Other responses:
+
+| Code | Description |
+| ---- | --------- |
+| `403` | File already exists.  |
+| `404` | User has no right to create a new file.  |
+

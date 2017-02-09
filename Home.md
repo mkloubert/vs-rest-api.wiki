@@ -8,7 +8,15 @@
 
 | Name | Description |
 | ---- | --------- |
+| [/api/editor](#apieditor-) | Accesses resources of the editor.  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
+
+#### /api/editor [[&uarr;](#apieditor-)]
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| GET | [[/api/editor|buildin_endpoints_get_editor]] | Gets the active editor. |
+| POST | [[/api/editor(/{file}) |buildin_endpoints_post_editor_file]] | Opens an empty tab or a tab for a file inside the workspace. |
 
 #### /api/workspace [[&uarr;](#endpoints-)]
 

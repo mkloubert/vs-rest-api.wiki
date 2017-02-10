@@ -8,7 +8,7 @@
 
 | Name | Description |
 | ---- | --------- |
-| [/api/editor](#apieditor-) | Accesses resources of the editor.  |
+| [/api/editor](#apieditor-) | Accesses resources of the editor (tab).  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
 
 #### /api/editor [[&uarr;](#apieditor-)]

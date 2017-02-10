@@ -41,11 +41,11 @@ Accesses resources of all opened editors.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/editor(/{id})|buildin_endpoints_delete_editors_id]] | Closes / hides an editor (tab). |
-| GET | [[/api/editor|buildin_endpoints_get_editors]] | Gets all opened editors. |
-| PATCH | [[/api/editor(/{id})|buildin_endpoints_patch_editors_id]] | Updates the content of an editor. |
-| POST | [[/api/editor(/{id})|buildin_endpoints_post_editors_id]] | Sets an editor (tab) on focus. |
-| PUT | [[/api/editor(/{id})|buildin_endpoints_put_editors_id]] | Saves the "dirty" / unsaved content of an editor (tab). |
+| DELETE | [[/api/editors(/{id})|buildin_endpoints_delete_editors_id]] | Closes / hides an editor (tab). |
+| GET | [[/api/editors|buildin_endpoints_get_editors]] | Gets all opened editors. |
+| PATCH | [[/api/editors(/{id})|buildin_endpoints_patch_editors_id]] | Updates the content of an editor. |
+| POST | [[/api/editors(/{id})|buildin_endpoints_post_editors_id]] | Sets an editor (tab) on focus. |
+| PUT | [[/api/editors(/{id})|buildin_endpoints_put_editors_id]] | Saves the "dirty" / unsaved content of an editor (tab). |
 
 #### /api/extensions [[&uarr;](#build-in-endpoints-)]
 

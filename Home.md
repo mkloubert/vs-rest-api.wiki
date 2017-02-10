@@ -10,6 +10,8 @@
 
 | Name | Description |
 | ---- | --------- |
+| [/api/appglobals](#apiappglobals-) | Accesses permanent data for all users outside the current workspace.  |
+| [/api/appstate](#apiappstate-) | Accesses permanent data for the current user / guest outside the current workspace.  |
 | [/api/commands](#apicommands-) | Accesses commands.  |
 | [/api/editor](#apieditor-) | Accesses resources of the active editor (tab).  |
 | [/api/editors](#apieditors-) | Accesses resources of all opened editors.  |
@@ -19,6 +21,26 @@
 | [/api/outputs](#apioutputs-) | Accesses resources of output channels handled by the extension.  |
 | [/api/state](#apistate-) | Accesses permanent data for the current user / guest.  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
+
+#### /api/appglobals [[&uarr;](#build-in-endpoints-)]
+
+Accesses permanent data for all users outside the current workspace.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| DELETE | [[/api/appglobals/{name}|buildin_endpoints_delete_appglobals_name]] | Deletes a value. |
+| GET | [[/api/appglobals|buildin_endpoints_get_appglobals_name]] | Returns all values. |
+| PUT | [[/api/appglobals/{name}|buildin_endpoints_put_appglobals_name]] | Saves a value. |
+
+#### /api/appstate [[&uarr;](#build-in-endpoints-)]
+
+Accesses permanent data for the current user / guest outside the current workspace.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| DELETE | [[/api/appstate/{name}|buildin_endpoints_delete_appstate_name]] | Deletes a value. |
+| GET | [[/api/appstate|buildin_endpoints_get_appstate_name]] | Returns all values. |
+| PUT | [[/api/appstate/{name}|buildin_endpoints_put_appstate_name]] | Saves a value. |
 
 #### /api/commands [[&uarr;](#build-in-endpoints-)]
 

@@ -2,7 +2,7 @@
 
 # [DELETE] /api/editors/{id}
 
-Deletes a file or folder inside the workspace.
+Closes / hides an editor (tab).
 
 [canClose](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#canclose) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
 

@@ -25,6 +25,8 @@ Transfer-Encoding: chunked
 {
     "code": 0,
     "data": [
+        // ...
+
         {
             "name": "editor.action.selectAll",
             "path": "/api/commands/editor.action.selectAll"
@@ -37,6 +39,8 @@ Transfer-Encoding: chunked
             "name": "editor.action.selectHighlights",
             "path": "/api/commands/editor.action.selectHighlights"
         }
+
+        // ...
     ]
 }
 ```

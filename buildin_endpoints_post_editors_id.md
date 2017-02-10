@@ -29,7 +29,7 @@ Transfer-Encoding: chunked
 {
     "code": 0,
     "data": {
-        "content": "<html>\r\nTest HTML file\r\n</html>",
+        "content": "<html>\r\nTest HTML file in 5th tab\r\n</html>",
         "file": {
             "mime": "text/html",
             "name": "test.html",

@@ -51,4 +51,4 @@ Transfer-Encoding: chunked
 | Code | Description |
 | ---- | --------- |
 | `403` | User has no right to update tab.  |
-| `404` | No (matching) tab found.  |
+| `404` | No active tab found.  |

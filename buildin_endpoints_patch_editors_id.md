@@ -8,45 +8,6 @@ Updates the content of an editor.
 
 ## Examples
 
-### Updates active tab
-
-Request:
-
-```http
-PATCH /api/editors
-
-<html>
-The new content
-</html>
-```
-
-Possible response:
-
-```http
-Content-type: application/json; charset=utf-8
-Content-encoding: gzip
-X-Vscode-Restapi: 1.0.0
-Date: Fri, 10 Feb 2017 15:24:33 GMT
-Connection: keep-alive
-Transfer-Encoding: chunked
-
-{
-    "code": 0,
-    "data": {
-        "content": "<html>\r\nThe new content\r\n</html>",
-        "file": {
-            "mime": "text/html",
-            "name": "test.html",
-            "path": "/api/workspace/test.html"
-        },
-        "isDirty": true,
-        "isUntitled": false,
-        "lang": "html",
-        "lines": 3
-    }
-}
-```
-
 ### Update specific tab
 
 Request:
@@ -88,7 +49,47 @@ Transfer-Encoding: chunked
 }
 ```
 
-### Other responses:
+
+### Updates active tab
+
+Request:
+
+```http
+PATCH /api/editors
+
+<html>
+The new content
+</html>
+```
+
+Possible response:
+
+```http
+Content-type: application/json; charset=utf-8
+Content-encoding: gzip
+X-Vscode-Restapi: 1.0.0
+Date: Fri, 10 Feb 2017 15:24:33 GMT
+Connection: keep-alive
+Transfer-Encoding: chunked
+
+{
+    "code": 0,
+    "data": {
+        "content": "<html>\r\nThe new content\r\n</html>",
+        "file": {
+            "mime": "text/html",
+            "name": "test.html",
+            "path": "/api/workspace/test.html"
+        },
+        "isDirty": true,
+        "isUntitled": false,
+        "lang": "html",
+        "lines": 3
+    }
+}
+```
+
+## Other responses:
 
 | Code | Description |
 | ---- | --------- |

@@ -11,6 +11,7 @@
 | [/api/commands](#apicommands-) | Accesses commands.  |
 | [/api/editor](#apieditor-) | Accesses resources of the active editor (tab).  |
 | [/api/editors](#apieditor-) | Accesses resources of all opened editors.  |
+| [/api/extensions](#apiextensions-) | Accesses resources of all known extensions.  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
 
 #### /api/commands [[&uarr;](#build-in-endpoints-)]
@@ -29,7 +30,7 @@ Accesses resources of the active editor (tab).
 | Method | Path | Description |
 | ---- | --------- | --------- |
 | GET | [[/api/editor|buildin_endpoints_get_editor]] | Gets the active editor. |
-| POST | [[/api/editor(/{file}) |buildin_endpoints_post_editor_file]] | Opens an empty tab or a tab for a file inside the workspace. |
+| POST | [[/api/editor(/{file})|buildin_endpoints_post_editor_file]] | Opens an empty tab or a tab for a file inside the workspace. |
 
 #### /api/editors [[&uarr;](#build-in-endpoints-)]
 
@@ -40,8 +41,17 @@ Accesses resources of all opened editors.
 | DELETE | [[/api/editor(/{id})|buildin_endpoints_delete_editors_id]] | Closes / hides an editor (tab). |
 | GET | [[/api/editor|buildin_endpoints_get_editors]] | Gets all opened editors. |
 | PATCH | [[/api/editor(/{id})|buildin_endpoints_patch_editors_id]] | Updates the content of an editor. |
-| POST | [[/api/editor((/{id})|buildin_endpoints_post_editors_id]] | Sets an editor (tab) on focus. |
+| POST | [[/api/editor(/{id})|buildin_endpoints_post_editors_id]] | Sets an editor (tab) on focus. |
 | PUT | [[/api/editor(/{id})|buildin_endpoints_put_editors_id]] | Saves the "dirty" / unsaved content of an editor (tab). |
+
+#### /api/extensions [[&uarr;](#build-in-endpoints-)]
+
+Accesses resources of all known extensions.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| GET | [[/api/extensions|buildin_endpoints_get_extensions]] | Gets all known extensions. |
+| POST | [[/api/extensions/{id}|buildin_endpoints_post_extensions_id]] | Activates an extension. |
 
 #### /api/workspace [[&uarr;](#build-in-endpoints-)]
 

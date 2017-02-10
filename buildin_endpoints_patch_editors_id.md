@@ -33,7 +33,7 @@ Transfer-Encoding: chunked
 {
     "code": 0,
     "data": {
-        "content": "<html>\r\The new content\r\n</html>",
+        "content": "<html>\r\nThe new content\r\n</html>",
         "file": {
             "mime": "text/html",
             "name": "test.html",
@@ -72,7 +72,7 @@ Transfer-Encoding: chunked
 {
     "code": 0,
     "data": {
-        "content": "<html>\r\The new content for 3rd tab\r\n</html>",
+        "content": "<html>\r\nThe new content for 3rd tab\r\n</html>",
         "file": {
             "mime": "text/html",
             "name": "test.html",

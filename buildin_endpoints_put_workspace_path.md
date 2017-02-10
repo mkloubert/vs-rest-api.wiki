@@ -6,7 +6,7 @@ Saves submitted content to a file.
 
 If the file does not exist, it is created, otherwise overwritten.
 
-[canDelete](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#candelete) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
+[canWrite](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#canwrite) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
 
 ## Example
 

@@ -4,6 +4,7 @@
 
 1. [Build-in endpoints](#build-in-endpoints-)
 2. [Custom endpoints](#custom-endpoints-)
+3. [Documentation](#documentation-)
 
 ### Build-in endpoints [[&uarr;](#table-of-contents)]
 
@@ -204,3 +205,7 @@ exports.POST = function(args) {
 ```
 
 HINT: Custom endpoints will always overwrite build-in ones!
+
+## Documentation [[&uarr;](#table-of-contents)]
+
+The full documentation of the extension's API can be found [here](https://mkloubert.github.io/vs-rest-api/).

@@ -66,7 +66,7 @@ Accesses resources of all known languages.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| GET | [[/api/extensions|buildin_endpoints_get_languages]] | List all known languages. |
+| GET | [[/api/extensions|buildin_endpoints_get_languages]] | Lists all known languages. |
 
 #### /api/outputs [[&uarr;](#build-in-endpoints-)]
 

@@ -81,7 +81,9 @@ Transfer-Encoding: chunked
         "isDirty": true,
         "isUntitled": false,
         "lang": "html",
-        "lines": 3
+        "lines": 3,
+        "id": 1,
+        "path": "/api/editors/1"
     }
 }
 ```

@@ -26,6 +26,8 @@ Transfer-Encoding: chunked
 
 {
     "code": 0,
-    "data": "The old value"
+    "data": {
+        "old": "The old value"
+    }
 }
 ```

@@ -27,3 +27,10 @@ Transfer-Encoding: chunked
     "code": 0
 }
 ```
+
+### Other responses:
+
+| Code | Description |
+| ---- | --------- |
+| `403` | User has no right to delete channel.  |
+| `404` | Channel not found.  |

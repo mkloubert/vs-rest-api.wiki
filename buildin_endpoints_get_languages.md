@@ -2,7 +2,7 @@
 
 # [GET] /api/languages
 
-List all known languages.
+Lists all known languages.
 
 ## Example
 

@@ -11,7 +11,7 @@ Saves a value.
 Request:
 
 ```http
-[PUT] /api/state/myVar
+PUT /api/state/myVar
 
 "The new value"
 ```

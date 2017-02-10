@@ -6,6 +6,8 @@ Updates an existing file inside the workspace.
 
 If the file does not exists, an error is returned.
 
+[canSave](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#cansave) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
+
 ## Example
 
 Request:

@@ -61,7 +61,7 @@ Accesses resources of output channels handled by the extension.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/outputs/{id}|buildin_endpoints_delete_outputs_id]] | Deletes an output channels handled by the extension. |
+| DELETE | [[/api/outputs/{id}|buildin_endpoints_delete_outputs_id]] | Deletes an output channel. |
 | GET | [[/api/outputs|buildin_endpoints_get_outputs]] | Gets all output channels handled by the extension. |
 | POST | [[/api/outputs/{name}|buildin_endpoints_post_outputs_name]] | Creates a new output channel. |
 | PATCH | [[/api/outputs/{id}|buildin_endpoints_patch_outputs_id]] | Overwrites the content of an output channel. |

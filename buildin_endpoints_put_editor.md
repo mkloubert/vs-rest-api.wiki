@@ -33,7 +33,7 @@ Transfer-Encoding: chunked
             "name": "test.html",
             "path": "/api/workspace/test.html"
         },
-        "isDirty": true,
+        "isDirty": false,
         "isUntitled": false,
         "lang": "html",
         "lines": 3,
@@ -47,4 +47,4 @@ Transfer-Encoding: chunked
 | Code | Description |
 | ---- | --------- |
 | `403` | User has no right to save the content of a tab.  |
-| `404` | No (matching) tab found.  |
+| `404` | No active tab found.  |

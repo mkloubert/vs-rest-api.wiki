@@ -3,6 +3,7 @@
 ## Table of contents
 
 1. [Build-in endpoints](#build-in-endpoints-)
+2. [Custom endpoints](#custom-endpoints-)
 
 ### Build-in endpoints [[&uarr;](#table-of-contents)]
 
@@ -64,3 +65,129 @@ Accesses or manipulates resources, like files or folders, inside the current wor
 | PATCH | [[/api/workspace/{path}|buildin_endpoints_patch_workspace_path]] | Updates an existing file inside the workspace. |
 | POST | [[/api/workspace/{path}|buildin_endpoints_post_workspace_path]] | Creates a new file inside the workspace. |
 | PUT | [[/api/workspace/{path}|buildin_endpoints_put_workspace_path]] | Saves the submitted content to a file inside the workspace. |
+
+### Custom endpoints [[&uarr;](#how-to-use-)]
+
+You can define custom endpoints that are executed via script.
+
+Define one ore more regular expressions in your [settings](#settings-) and the scripts that should be executed, if a patter matches:
+
+```json
+{
+    "rest.api": {
+        // ...
+        
+        "enpoints": {
+            "myendpoint": {
+                "script": "./my-endpoint.js",
+                "options": "Hello!"
+            }
+        }
+    }
+}
+```
+
+The `./my-endpoint.js` must contain a public function with the name of the current HTTP request method (upper case).
+
+For example if you want to make a simple `GET` request
+
+```
+GET /api/myendpoint
+```
+
+your script should look like this:
+
+```javascript
+exports.GET = function(args) {
+    // access VS Code API (s. https://code.visualstudio.com/Docs/extensionAPI/vscode-api)
+    var vscode = require('vscode');
+    
+    // access Node.js API provided by VS Code
+    // s.  (s. https://nodejs.org/api/)
+    var fs = require('fs');
+    
+    // access an own module
+    var myModule = require('./my-module.js');
+    
+    // access a module used by the extension:
+    // s. https://mkloubert.github.io/vs-rest-api/modules/_helpers_.html
+    var helpers = args.require('./helpers');
+    // s. https://mkloubert.github.io/vs-rest-api/modules/_host_helpers_.html
+    var hostHelpers = args.require('./host/helpers');
+    
+    // access a module that is part of the extentsion
+    // s. https://github.com/mkloubert/vs-rest-api/blob/master/package.json
+    var glob = args.require('glob');
+    
+    // access the data from the settings
+    // from the example above this is: "Hello!"
+    var opts = args.options;
+    
+    // share / store data (while current session)...
+    // ... for this script
+    var myState = args.state;
+    args.state = new Date();
+    // ... with other scripts of this type
+    args.globalState['myEndpoint'] = new Date();
+    // ... with the whole workspace
+    args.workspaceState['myEndpoint'] = new Date();
+    
+    // if you want to return an AJAX response object:
+    // s. https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.apiresponse.html
+    {
+        args.response.code = 666;  // the response code (not the HTTP response code!)
+        args.response.msg = 'Result of the evil!';  // a custom message for more information
+        args.response.data = {
+            'mk': 23979,
+            'TM': '5979'
+        };
+    }
+    
+    // if you want to return custom content
+    // instead of the object in 'args.response'
+    // s. https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.apimethodarguments.html#setcontent
+    {
+        var html = fs.readFileSync('/path/to/my/file.html');
+    
+        args.setContent(html, 'text/html');
+    }
+    
+    // custom HTTP status code
+    args.statusCode = 202;
+
+    // ...
+}
+```
+
+The `args` parameter of the function uses the [ApiMethodArguments](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.apimethodarguments.html) interface.
+
+You can return a [Promise](https://github.com/Microsoft/vscode-extension-vscode/blob/master/thenable.d.ts) for async executions or nothing for sync executions (as in this example).
+
+You are also able to define functions for other request methods, like `POST` or `DELETE`, which are supported by [http](https://nodejs.org/api/http.html) / [https](https://nodejs.org/api/https.html) modules of [Node.js](https://nodejs.org/api/):
+
+```javascript
+// [DELETE]  /api/myendpoint
+exports.DELETE = function(args) {
+    return new Promise(function(resolve, reject) {
+        // for async executions
+        
+        try {
+            // ...
+        
+            resolve();  // MUST be called at the end
+                        // on SUCCESS
+        }
+        catch (e) {
+            reject(e);  // MUST be called at the end
+                        // on ERROR
+        }
+    });
+}
+
+// [POST]  /api/myendpoint
+exports.POST = function(args) {
+    // no (promise) result means: sync execution
+}
+```
+
+HINT: Custom endpoints will always overwrite build-in ones!

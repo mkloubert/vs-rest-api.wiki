@@ -36,6 +36,7 @@ Accesses resources of the active editor (tab).
 | GET | [[/api/editor|buildin_endpoints_get_editor]] | Gets the active editor. |
 | PATCH | [[/api/editor|buildin_endpoints_patch_editor]] | Updates the content of the active editor. |
 | POST | [[/api/editor(/{file})|buildin_endpoints_post_editor_file]] | Opens an empty tab or a tab for a file inside the workspace. |
+| PUT | [[/api/editor|buildin_endpoints_put_editor]] | Saves the "dirty" / unsaved content of the active editor (tab). |
 
 #### /api/editors [[&uarr;](#build-in-endpoints-)]
 

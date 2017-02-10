@@ -10,7 +10,7 @@
 | ---- | --------- |
 | [/api/commands](#apicommands-) | Accesses commands.  |
 | [/api/editor](#apieditor-) | Accesses resources of the active editor (tab).  |
-| [/api/editors](#apieditor-) | Accesses resources of all opened editors.  |
+| [/api/editors](#apieditors-) | Accesses resources of all opened editors.  |
 | [/api/extensions](#apiextensions-) | Accesses resources of all known extensions.  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
 

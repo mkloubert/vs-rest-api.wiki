@@ -1,6 +1,6 @@
-[[Home]] >> [[Build-in endpoints|Home#build-in-endpoints-]] >> [PATCH] /api/editors/{id}
+[[Home]] >> [[Build-in endpoints|Home#build-in-endpoints-]] >> [PATCH] /api/editors(/{id})
 
-# [PATCH] /api/editors/{id}
+# [PATCH] /api/editors(/{id})
 
 Updates the content of an editor.
 

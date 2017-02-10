@@ -34,3 +34,10 @@ Transfer-Encoding: chunked
     }
 }
 ```
+
+### Other responses:
+
+| Code | Description |
+| ---- | --------- |
+| `403` | User has no right to write to channel.  |
+| `404` | Channel not found.  |

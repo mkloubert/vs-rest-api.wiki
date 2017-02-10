@@ -9,10 +9,13 @@
 | Name | Description |
 | ---- | --------- |
 | [/api/commands](#apicommands-) | Accesses commands.  |
-| [/api/editor](#apieditor-) | Accesses resources of the editor (tab).  |
+| [/api/editor](#apieditor-) | Accesses resources of the active editor (tab).  |
+| [/api/editors](#apieditor-) | Accesses resources of all opened editors.  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
 
 #### /api/commands [[&uarr;](#build-in-endpoints-)]
+
+Accesses commands.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
@@ -21,10 +24,24 @@
 
 #### /api/editor [[&uarr;](#build-in-endpoints-)]
 
+Accesses resources of the active editor (tab).
+
 | Method | Path | Description |
 | ---- | --------- | --------- |
 | GET | [[/api/editor|buildin_endpoints_get_editor]] | Gets the active editor. |
 | POST | [[/api/editor(/{file}) |buildin_endpoints_post_editor_file]] | Opens an empty tab or a tab for a file inside the workspace. |
+
+#### /api/editors [[&uarr;](#build-in-endpoints-)]
+
+Accesses resources of all opened editors.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| DELETE | [[/api/editor|buildin_endpoints_get_editors_id]] | Closes / hides an editor (tab). |
+| GET | [[/api/editor|buildin_endpoints_get_editors]] | Gets all opened editors. |
+| PATCH | [[/api/editor|buildin_endpoints_patch_editors_id]] | Updates the content of an editor. |
+| POST | [[/api/editor|buildin_endpoints_post_editors_id]] | Sets an editor (tab) on focus. |
+| PUT | [[/api/editor|buildin_endpoints_put_editors_id]] | Saves the "dirty" / unsaved content of an editor (tab). |
 
 #### /api/workspace [[&uarr;](#build-in-endpoints-)]
 

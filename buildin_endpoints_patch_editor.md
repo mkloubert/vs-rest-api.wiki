@@ -2,7 +2,7 @@
 
 # [PATCH] /api/editor
 
-	Updates the content of the active editor.
+Updates the content of the active editor.
 
 [canWrite](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#canwrite) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
 

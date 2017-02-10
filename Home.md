@@ -17,7 +17,7 @@
 | Method | Path | Description |
 | ---- | --------- | --------- |
 | GET | [[/api/commands|buildin_endpoints_get_commands]] | Gets a list of available commands. |
-| POST | [[/api/commands(/{command}) |buildin_endpoints_post_commands_command]] | Executes a command. |
+| POST | [[/api/commands/{command}|buildin_endpoints_post_commands_command]] | Executes a command. |
 
 #### /api/editor [[&uarr;](#build-in-endpoints-)]
 

@@ -1,6 +1,6 @@
-[[Home]] >> [[Build-in endpoints|Home#build-in-endpoints-]] >> [DELETE] /api/editors/{id}
+[[Home]] >> [[Build-in endpoints|Home#build-in-endpoints-]] >> [DELETE] /api/editors(/{id})
 
-# [DELETE] /api/editors/{id}
+# [DELETE] /api/editors(/{id})
 
 Closes / hides an editor (tab).
 

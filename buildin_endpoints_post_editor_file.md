@@ -8,6 +8,35 @@ Opens an empty tab or a tab for a file inside the workspace.
 
 ## Examples
 
+### Open file
+
+![Demo Open file tab](https://raw.githubusercontent.com/mkloubert/vs-rest-api/master/demos/demo1.gif)
+
+```http
+POST /api/editor/test.html
+```
+
+Possible response:
+
+```http
+{
+    "code": 0,
+    "data": {
+        "content": "<html>\r\n    \r\nHello, guys!\r\n\r\nThis file opened via the API ;-)\r\n\r\n</html>",
+        "file": {
+            "mime": "text/html",
+            "name": "test.html",
+            "path": "/api/workspace/test.html"
+        },
+        "isDirty": false,
+        "isUntitled": false,
+        "lang": "html",
+        "lines": 7,
+        "openPath": "/api/editor/test.html"
+    }
+}
+```
+
 ### Open empty tab
 
 ```http
@@ -35,35 +64,6 @@ Transfer-Encoding: chunked
         "isUntitled": true,
         "lang": "plaintext",
         "lines": 1
-    }
-}
-```
-
-### Open file
-
-![Demo Open file tab](https://raw.githubusercontent.com/mkloubert/vs-rest-api/master/demos/demo1.gif)
-
-```http
-POST /api/editor/test.html
-```
-
-Possible response:
-
-```http
-{
-    "code": 0,
-    "data": {
-        "content": "<html>\r\n    \r\nHello, guys!\r\n\r\nThis file opened via the API ;-)\r\n\r\n</html>",
-        "file": {
-            "mime": "text/html",
-            "name": "test.html",
-            "path": "/api/workspace/test.html"
-        },
-        "isDirty": false,
-        "isUntitled": false,
-        "lang": "html",
-        "lines": 7,
-        "openPath": "/api/editor/test.html"
     }
 }
 ```

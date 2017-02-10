@@ -4,7 +4,7 @@
 
 Saves the "dirty" / unsaved content of the active editor (tab).
 
-[canSave](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#cansave) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
+[canWrite](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#canwrite) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
 
 ## Examples
 

@@ -4,6 +4,8 @@
 
 Creates a new output channel.
 
+[canCreate](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#cancreate) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
+
 ## Example
 
 Request:

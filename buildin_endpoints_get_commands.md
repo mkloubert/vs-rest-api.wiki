@@ -38,3 +38,9 @@ Transfer-Encoding: chunked
     ]
 }
 ```
+
+## Other responses:
+
+| Code | Description |
+| ---- | --------- |
+| `404` | User has no right to list commands.  |

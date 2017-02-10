@@ -8,29 +8,6 @@ Closes / hides an editor (tab).
 
 ## Examples
 
-### Close active tab
-
-Request:
-
-```http
-DELETE /api/editors
-```
-
-Possible response:
-
-```http
-Content-type: application/json; charset=utf-8
-Content-encoding: gzip
-X-Vscode-Restapi: 1.0.0
-Date: Fri, 10 Feb 2017 15:06:36 GMT
-Connection: keep-alive
-Transfer-Encoding: chunked
-
-{
-    "code": 0
-}
-```
-
 ### Close specific tab
 
 Request:
@@ -54,7 +31,30 @@ Transfer-Encoding: chunked
 }
 ```
 
-### Other responses:
+### Close active tab
+
+Request:
+
+```http
+DELETE /api/editors
+```
+
+Possible response:
+
+```http
+Content-type: application/json; charset=utf-8
+Content-encoding: gzip
+X-Vscode-Restapi: 1.0.0
+Date: Fri, 10 Feb 2017 15:06:36 GMT
+Connection: keep-alive
+Transfer-Encoding: chunked
+
+{
+    "code": 0
+}
+```
+
+## Other responses:
 
 | Code | Description |
 | ---- | --------- |

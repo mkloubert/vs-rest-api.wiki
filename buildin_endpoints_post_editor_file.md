@@ -4,6 +4,8 @@
 
 Opens an empty tab or a tab for a file inside the workspace.
 
+[canOpen](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#canopen) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
+
 ## Examples
 
 ### Open empty tab

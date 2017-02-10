@@ -2,9 +2,80 @@
 
 ## Table of contents
 
-1. [Build-in endpoints](#build-in-endpoints-)
-2. [Custom endpoints](#custom-endpoints-)
-3. [Documentation](#documentation-)
+1. [Settings](#settings-)
+   * [Users and guests](#users-and-guests-)
+2. [Build-in endpoints](#build-in-endpoints-)
+3. [Custom endpoints](#custom-endpoints-)
+4. [Documentation](#documentation-)
+
+### Settings [[&uarr;](#table-of-contents)]
+
+Open (or create) your `settings.json` in your `.vscode` subfolder of your workspace.
+
+Add a `deploy` section:
+
+```json
+{
+    "rest.api": {
+        "autoStart": true,
+        "openInBrowser": true,
+        
+        "guest": {
+            "isActive": false
+        },
+
+        "users": [
+            {
+                "name": "mkloubert",
+                "password": "P@sswort123!"
+            },
+            {
+                "name": "jlpicard",
+                "password": "NCC-1701-D"
+            },
+            {
+                "name": "neo",
+                "password": "Follow_the_white_rabbit"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `autoStart` | Start HTTP on startup or not. Default: `(false)` |
+| `disableNewVersionPopups` | Disables popups that report for a new (installed) version. Default: `(false)` |
+| `endpoints` | One or more [custom endpoints](#custom-endpoints-). |
+| `globals` | Global data for scripts, e.g. |
+| `guest` | [Settings](#users-and-guests-) for the guest account. This can also be a boolean value that indicates if the account should be active or not. Default: `(false)` |
+| `lang` | The ID of the language to use, like `en` or `de`, otherwise the editor's language is used. |
+| `openInBrowser` | Indicates if the root endpoint should be opened in browser after host has been started or not. Default: `(false)` |
+| `port` | The TCP port the HTTP server should listen on. Default: `1781` |
+| `preparer` | The path to a script that can be used for preparing user objects before they are used in an API. |
+| `realm` | The name of the realm for the [basic authentification](https://en.wikipedia.org/wiki/Basic_access_authentication). Default: `REST API for Visual Studio Code (vs-rest-api)` |
+| `showPopupOnSuccess` | Indicates if an info popup / notification should be displayed after a successful start / stop of the API host. Default: `8true)` |
+| `ssl` | Settings for setup secure HTTP. |
+| `users` | One or more [user](#users-and-guests-) to define. |
+| `validator` | A path to a script that validates the user / connection. |
+| `withDot` | Show (directories) with leading '.' character all accounts or not. Default: `(false)` |
+
+#### Users and guests [[&uarr;](#settings-)]
+
+| Name | Description |
+| ---- | --------- |
+| `canActivate` | Defines if account is able to activate extensions or not. Default: `(false)` |
+| `canClose` | Defines if account is able to close editor tabs or not. Default: `(false)` |
+| `canCreate` | Defines if account is able to create things like output channels or not. Default: `(false)` |
+| `canDelete` | Defines if account is able to activate extensions or not. Default: `(false)` |
+| `canExecute` | Defines if account is able to execute commands or not. Default: `(false)` |
+| `canOpen` | Defines if account is able to open an editor tab in VS Code or not. Default: `(false)` |
+| `canWrite` | Defines if account has write access or not. Default: `(false)` |
+| `exclude` | One or more [glob pattern](https://github.com/isaacs/node-glob) that defines what files are NOT visible for this user / guest. |
+| `files` | One or more [glob pattern](https://github.com/isaacs/node-glob) that defines what files are visible for this user / guest. |
+| `isActive` | Is account active or not. Default: `(true)` |
+| `values` | Custom values for the account. |
+| `withDot` | Show (directories) with leading '.' character for the account or not. Default: `(false)` |
 
 ### Build-in endpoints [[&uarr;](#table-of-contents)]
 

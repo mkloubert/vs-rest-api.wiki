@@ -58,7 +58,7 @@ Transfer-Encoding: chunked
             "name": "test.html",
             "path": "/api/workspace/test.html"
         },
-        "isDirty": true,
+        "isDirty": false,
         "isUntitled": false,
         "lang": "html",
         "lines": 3,

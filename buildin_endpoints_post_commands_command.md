@@ -14,7 +14,7 @@ Possible result:
 
 ```http
 Content-type: application/json; charset=utf-8
-X-Vscode-Restapi: 0.11.0
+X-Vscode-Restapi: 1.0.0
 Date: Fri, 10 Feb 2017 00:26:21 GMT
 Connection: keep-alive
 Transfer-Encoding: chunked

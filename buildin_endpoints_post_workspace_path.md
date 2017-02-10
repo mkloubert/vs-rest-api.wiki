@@ -6,7 +6,7 @@ Creates a new file inside the workspace.
 
 If the file exists, an error is returned.
 
-[canDelete](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#candelete) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
+[canWrite](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#canwrite) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
 
 ## Example
 

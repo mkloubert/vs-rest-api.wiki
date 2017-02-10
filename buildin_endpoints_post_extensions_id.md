@@ -42,4 +42,4 @@ Transfer-Encoding: chunked
 | Code | Description |
 | ---- | --------- |
 | `403` | User has no right to activate extensions.  |
-| `404` | No (matching) tab found.  |
+| `404` | No (matching) extension(s) found.  |

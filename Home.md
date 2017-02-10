@@ -8,17 +8,25 @@
 
 | Name | Description |
 | ---- | --------- |
+| [/api/commands](#apicommands-) | Accesses commands.  |
 | [/api/editor](#apieditor-) | Accesses resources of the editor (tab).  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
 
-#### /api/editor [[&uarr;](#apieditor-)]
+#### /api/commands [[&uarr;](#build-in-endpoints-)]
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| GET | [[/api/commands|buildin_endpoints_get_commands]] | Gets a list of available commands. |
+| POST | [[/api/commands(/{command}) |buildin_endpoints_post_commands_command]] | Executes a command. |
+
+#### /api/editor [[&uarr;](#build-in-endpoints-)]
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
 | GET | [[/api/editor|buildin_endpoints_get_editor]] | Gets the active editor. |
 | POST | [[/api/editor(/{file}) |buildin_endpoints_post_editor_file]] | Opens an empty tab or a tab for a file inside the workspace. |
 
-#### /api/workspace [[&uarr;](#endpoints-)]
+#### /api/workspace [[&uarr;](#build-in-endpoints-)]
 
 Accesses or manipulates resources, like files or folders, inside the current workspace.
 

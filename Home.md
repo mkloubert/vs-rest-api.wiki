@@ -14,6 +14,7 @@
 | [/api/editor](#apieditor-) | Accesses resources of the active editor (tab).  |
 | [/api/editors](#apieditors-) | Accesses resources of all opened editors.  |
 | [/api/extensions](#apiextensions-) | Accesses resources of all known extensions.  |
+| [/api/languages](#apilanguages-) | Accesses resources of all known languages.  |
 | [/api/outputs](#apioutputs-) | Accesses resources of output channels handled by the extension.  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
 
@@ -58,6 +59,14 @@ Accesses resources of all known extensions.
 | ---- | --------- | --------- |
 | GET | [[/api/extensions|buildin_endpoints_get_extensions]] | Gets all known extensions. |
 | POST | [[/api/extensions/{id}|buildin_endpoints_post_extensions_id]] | Activates an extension. |
+
+#### /api/languages [[&uarr;](#build-in-endpoints-)]
+
+Accesses resources of all known languages.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| GET | [[/api/extensions|buildin_endpoints_get_languages]] | List all known languages. |
 
 #### /api/outputs [[&uarr;](#build-in-endpoints-)]
 

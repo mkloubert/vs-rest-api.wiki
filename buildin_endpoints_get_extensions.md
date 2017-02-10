@@ -42,7 +42,7 @@ Transfer-Encoding: chunked
             "isActive": true,
             "localPath": "C:\\Users\\mkloubert\\.vscode\\extensions\\mkloubert.vs-script-commands-1.4.2",
             "path": "/api/extensions/mkloubert.vs-script-commands"
-        }
+        },
         {
             "id": "Telerik.nativescript",
             "isActive": true,

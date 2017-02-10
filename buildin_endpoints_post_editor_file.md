@@ -41,6 +41,8 @@ Transfer-Encoding: chunked
 
 ### Open file
 
+![Demo Open file tab](https://raw.githubusercontent.com/mkloubert/vs-rest-api/master/demos/demo1.gif)
+
 ```http
 POST /api/editor/test.html
 ```

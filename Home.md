@@ -13,6 +13,7 @@
 | [/api/editor](#apieditor-) | Accesses resources of the active editor (tab).  |
 | [/api/editors](#apieditors-) | Accesses resources of all opened editors.  |
 | [/api/extensions](#apiextensions-) | Accesses resources of all known extensions.  |
+| [/api/outputs](#apioutputs-) | Accesses resources of output channels handled by the extension.  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
 
 #### /api/commands [[&uarr;](#build-in-endpoints-)]
@@ -53,6 +54,18 @@ Accesses resources of all known extensions.
 | ---- | --------- | --------- |
 | GET | [[/api/extensions|buildin_endpoints_get_extensions]] | Gets all known extensions. |
 | POST | [[/api/extensions/{id}|buildin_endpoints_post_extensions_id]] | Activates an extension. |
+
+#### /api/outputs [[&uarr;](#build-in-endpoints-)]
+
+Accesses resources of output channels handled by the extension.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| DELETE | [[/api/outputs/{id}|buildin_endpoints_delete_outputs_id]] | Deletes an output channels handled by the extension. |
+| GET | [[/api/outputs|buildin_endpoints_get_outputs]] | Gets all output channels handled by the extension. |
+| POST | [[/api/outputs/{name}|buildin_endpoints_post_outputs_name]] | Creates a new output channel. |
+| PATCH | [[/api/outputs/{id}|buildin_endpoints_patch_outputs_id]] | Overwrites the content of an output channel. |
+| PUT | [[/api/outputs/{id}|buildin_endpoints_put_outputs_id]] | Appends content to an output channel. |
 
 #### /api/workspace [[&uarr;](#build-in-endpoints-)]
 

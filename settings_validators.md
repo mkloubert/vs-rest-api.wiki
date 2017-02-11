@@ -66,7 +66,7 @@ exports.validate = function(args) {
 }
 ```
 
-You can return a [Promise](https://github.com/Microsoft/vscode-extension-vscode/blob/master/thenable.d.ts) for async executions or nothing for sync executions (as in this example).
+You can return a [Promise](https://github.com/Microsoft/vscode-extension-vscode/blob/master/thenable.d.ts) for async executions, a boolean or nothing (what means `(true)`) for sync executions (as in this example).
 
 The `args` parameter uses the [ValidatorArguments](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.validatorarguments.html) interface.
 

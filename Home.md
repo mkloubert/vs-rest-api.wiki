@@ -97,6 +97,7 @@ Add a `deploy` section:
 | [/api/editor](#apieditor-) | Accesses resources of the active editor (tab).  |
 | [/api/editors](#apieditors-) | Accesses resources of all opened editors.  |
 | [/api/extensions](#apiextensions-) | Accesses resources of all known extensions.  |
+| [/api/files](#apifiles-) | Accesses resources for handling file operations.  |
 | [/api/globals](#apiglobals-) | Accesses permanent data for all users.  |
 | [/api/languages](#apilanguages-) | Accesses resources of all known languages.  |
 | [/api/outputs](#apioutputs-) | Accesses resources of output channels handled by the extension.  |
@@ -164,6 +165,14 @@ Accesses resources of all known extensions.
 | ---- | --------- | --------- |
 | GET | [[/api/extensions|buildin_endpoints_get_extensions]] | Gets all known extensions. |
 | POST | [[/api/extensions/{id}|buildin_endpoints_post_extensions_id]] | Activates an extension. |
+
+#### /api/files [[&uarr;](#build-in-endpoints-)]
+
+Accesses resources for handling file operations.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| POST | [[/api/files|buildin_endpoints_post_files]] | Searches for files inside the workspace. |
 
 #### /api/globals [[&uarr;](#build-in-endpoints-)]
 

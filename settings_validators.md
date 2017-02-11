@@ -61,7 +61,7 @@ exports.validate = function(args) {
 
     // ...
 
-    // (false) will reject the connect
+    // (false) will reject the connection
     return args.user.account.name != "mkloubert";
 }
 ```

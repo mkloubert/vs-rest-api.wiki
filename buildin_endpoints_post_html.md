@@ -19,7 +19,7 @@ POST /api/html
 }
 ```
 
-Instead of submitting an object that uses the [NewHtmlDocument](https://mkloubert.github.io/vs-rest-api/interfaces/_api_html_.newhtmldocument.html) interface, you can simply submit a JSON parsed string object.
+Instead of submitting an object that uses the [NewHtmlDocument](https://mkloubert.github.io/vs-rest-api/interfaces/_api_html_.newhtmldocument.html) interface, you can simply submit a JSON parsed string object, like `"<html>Hello, guys!</html>"`.
 
 Possible response:
 

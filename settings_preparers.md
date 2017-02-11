@@ -61,9 +61,10 @@ exports.prepare = function(args) {
 
     // ...
 
-    // work with the object in 'args.user'
+    // work with the object in 'args.user', e.g.
     // s. https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.user.html
-    return args.user.account.name != "mkloubert";
+    args.user.set("myValue",
+                  "This is value for the user that is stored while the current session");
 }
 ```
 

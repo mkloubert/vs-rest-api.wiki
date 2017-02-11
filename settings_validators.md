@@ -61,12 +61,13 @@ exports.validate = function(args) {
 
     // ...
 
-
+    // (false) will reject the connect
+    return args.user.account.name != "mkloubert";
 }
 ```
 
+You can return a [Promise](https://github.com/Microsoft/vscode-extension-vscode/blob/master/thenable.d.ts) for async executions or nothing for sync executions (as in this example).
+
 The `args` parameter uses the [ValidatorArguments](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.validatorarguments.html) interface.
 
-The `value` property of `args` uses the [RemoteClient](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.remoteclient.html) interface.
-
-You can return a [Promise](https://github.com/Microsoft/vscode-extension-vscode/blob/master/thenable.d.ts) for async executions or nothing for sync executions (as in this example).
+The [value](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.validatorarguments.html#value) property of `args` uses the [RemoteClient](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.remoteclient.html) interface.

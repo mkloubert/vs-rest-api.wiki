@@ -99,6 +99,7 @@ Add a `deploy` section:
 | [/api/extensions](#apiextensions-) | Accesses resources of all known extensions.  |
 | [/api/files](#apifiles-) | Accesses resources for handling file operations.  |
 | [/api/globals](#apiglobals-) | Accesses permanent data for all users.  |
+| [/api/html](#apihtml-) | Accesses resources for handling HTML documents.  |
 | [/api/languages](#apilanguages-) | Accesses resources of all known languages.  |
 | [/api/outputs](#apioutputs-) | Accesses resources of output channels handled by the extension.  |
 | [/api/popups](#apipopups-) | Accesses resources for handling popup messages.  |
@@ -184,6 +185,12 @@ Accesses permanent data for all users.
 | DELETE | [[/api/globals/{name}|buildin_endpoints_delete_globals_name]] | Deletes a value. |
 | GET | [[/api/globals|buildin_endpoints_get_globals_name]] | Returns all values. |
 | PUT | [[/api/globals/{name}|buildin_endpoints_put_globals_name]] | Saves a value. |
+
+#### /api/html [[&uarr;](#build-in-endpoints-)]
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| POST | [[/api/html|buildin_endpoints_post_html]] | Opens a new HTML document (tab) in editor. |
 
 #### /api/languages [[&uarr;](#build-in-endpoints-)]
 

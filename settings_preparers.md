@@ -24,7 +24,7 @@ First define the script in your settings:
 The `./my-preparer.js` should look like this:
 
 ```javascript
-exports.validate = function(args) {
+exports.prepare = function(args) {
     // access VS Code API (s. https://code.visualstudio.com/Docs/extensionAPI/vscode-api)
     var vscode = require('vscode');
     

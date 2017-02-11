@@ -101,6 +101,7 @@ Add a `deploy` section:
 | [/api/globals](#apiglobals-) | Accesses permanent data for all users.  |
 | [/api/languages](#apilanguages-) | Accesses resources of all known languages.  |
 | [/api/outputs](#apioutputs-) | Accesses resources of output channels handled by the extension.  |
+| [/api/popups](#apipopups-) | Accesses resources for handling popup messages.  |
 | [/api/state](#apistate-) | Accesses permanent data for the current user / guest.  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
 
@@ -203,6 +204,14 @@ Accesses resources of output channels handled by the extension.
 | POST | [[/api/outputs/{name}|buildin_endpoints_post_outputs_name]] | Creates a new output channel. |
 | PATCH | [[/api/outputs/{id}|buildin_endpoints_patch_outputs_id]] | Overwrites the content of an output channel. |
 | PUT | [[/api/outputs/{id}|buildin_endpoints_put_outputs_id]] | Appends content to an output channel. |
+
+#### /api/popups [[&uarr;](#build-in-endpoints-)]
+
+Accesses resources for handling popup messages.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| POST | [[/api/popups|buildin_endpoints_post_popups]] | Shows a popup in the editor. |
 
 #### /api/state [[&uarr;](#build-in-endpoints-)]
 

@@ -75,6 +75,7 @@ Add a `deploy` section:
 | Name | Description |
 | ---- | --------- |
 | `canActivate` | Defines if account is able to activate extensions or not. Default: `(false)` |
+| `canAnything` | Defines if account is able to do anything with the API or not. Default: `(false)` |
 | `canClose` | Defines if account is able to close editor tabs or not. Default: `(false)` |
 | `canCreate` | Defines if account is able to create things like output channels or not. Default: `(false)` |
 | `canDelete` | Defines if account is able to activate extensions or not. Default: `(false)` |

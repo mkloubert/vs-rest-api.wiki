@@ -15,7 +15,7 @@ POST /api/popups
   "message": "Select all in active editor?",
   "items": [
     {
-      "title": "Ja",
+      "title": "Yes!",
       "command": "editor.action.selectAll"
     }
   ],

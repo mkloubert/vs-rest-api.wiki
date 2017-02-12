@@ -27,7 +27,7 @@ In this example `./my-hook.js` will be called, after a `delete` operation has be
 
 The format of a hook name is `endpoint`.`http-method`.
 
-The should look like this:
+The script should look like this:
 
 ```javascript
 exports.onHook = function(args) {

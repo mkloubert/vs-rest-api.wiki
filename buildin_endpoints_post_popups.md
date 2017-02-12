@@ -25,7 +25,7 @@ POST /api/popups
 }
 ```
 
-s. [ShowMessageOptions](https://mkloubert.github.io/vs-rest-api/interfaces/_api_popups_.showmessageoptions.html) for more information.
+Instead of submitting a [ShowMessageOptions](https://mkloubert.github.io/vs-rest-api/interfaces/_api_popups_.showmessageoptions.html) object, you can simply use a JSON parsed string, like `"Select all in active editor?"`, which represents the message.
 
 Possible response:
 

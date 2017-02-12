@@ -25,6 +25,8 @@ First define the script in your settings:
 
 In this example `./my-hook.js` will be called, after a `delete` operation has been made on the `workspace` endpoint.
 
+The format of a hook name is `endpoint`.`http-method`.
+
 The should look like this:
 
 ```javascript

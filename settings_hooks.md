@@ -12,8 +12,10 @@ First define the script in your settings:
         // ...
 
         "hooks": {
-            "script": "./my-hook.js",
-            "options": 5979
+            "(workspace)(\\.)(delete)": {
+                "script": "./my-hook.js",
+                "options": 5979
+            }
         }
 
         // ...
@@ -21,7 +23,9 @@ First define the script in your settings:
 }
 ```
 
-The `./my-hook.js` should look like this:
+In this example `./my-hook.js` will be called, after a `delete` operation has been made on the `workspace` endpoint.
+
+The should look like this:
 
 ```javascript
 exports.onHook = function(args) {
@@ -64,3 +68,5 @@ exports.onHook = function(args) {
 ```
 
 You can return a [Promise](https://github.com/Microsoft/vscode-extension-vscode/blob/master/thenable.d.ts) for async executions or nothing for sync executions.
+
+The `args` parameter uses the [ApiHookExecutorArguments](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.apihookexecutorarguments.html) interface.

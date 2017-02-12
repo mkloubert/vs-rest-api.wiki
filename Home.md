@@ -50,6 +50,7 @@ Add a `deploy` section:
 | `globals` | Global data for scripts, e.g. |
 | `guest` | [Settings](#users-and-guests-) for the guest account. This can also be a boolean value that indicates if the account should be active or not. Default: `(false)` |
 | `lang` | The ID of the language to use, like `en` or `de`, otherwise the editor's language is used. |
+| `hooks` | One or more hook to define. s. [[Hooks|settings_hooks]] |
 | `openInBrowser` | Indicates if the root endpoint should be opened in browser after host has been started or not. Default: `(false)` |
 | `port` | The TCP port the HTTP server should listen on. Default: `1781` |
 | `preparer` | The path to a script that can be used for preparing user objects before they are used in an API. s. [[Preparers|settings_preparers]] |

@@ -70,4 +70,6 @@ You can return a [Promise](https://github.com/Microsoft/vscode-extension-vscode/
 
 The `args` parameter uses the [ValidatorArguments](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.validatorarguments.html) interface.
 
+The [context](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.validatorarguments.html#context) property of `args` uses the [ValidateConnectionContext](https://mkloubert.github.io/vs-rest-api/interfaces/_host_.validateconnectioncontext.html) interface.
+
 The [value](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.validatorarguments.html#value) property of `args` uses the [RemoteClient](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.remoteclient.html) interface.

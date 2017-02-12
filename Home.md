@@ -83,11 +83,19 @@ Add a `deploy` section:
 | `canExecute` | Defines if account is able to execute commands or not. Default: `(false)` |
 | `canOpen` | Defines if account is able to open an editor tab in VS Code or not. Default: `(false)` |
 | `canWrite` | Defines if account has write access or not. Default: `(false)` |
+| `endpoints` | One or more endpoint(s) defined by [regular expressions](https://en.wikipedia.org/wiki/Regular_expression), which are available for the user / guest. |
 | `exclude` | One or more [glob pattern](https://github.com/isaacs/node-glob) that defines what files are NOT visible for this user / guest. |
 | `files` | One or more [glob pattern](https://github.com/isaacs/node-glob) that defines what files are visible for this user / guest. |
 | `isActive` | Is account active or not. Default: `(true)` |
 | `values` | Custom values for the account. |
 | `withDot` | Show (directories) with leading '.' character for the account or not. Default: `(false)` |
+
+##### User / guest endpoints [[&uarr;](#users-and-guests-)]
+
+| Name | Description |
+| ---- | --------- |
+| `isAvailable` | Endpoint is available or not. Default: `(true)` |
+| `methods` | A list of one or more HTTP methods that are allowed for the user. Default: all |
 
 ### Build-in endpoints [[&uarr;](#table-of-contents)]
 

@@ -60,9 +60,9 @@ exports.onHook = function(args) {
     var myState = args.state;
     args.state = new Date();
     // ... with other scripts of this type
-    args.globalState['myValidator'] = new Date();
+    args.globalState['myHook'] = new Date();
     // ... with the whole workspace
-    args.workspaceState['myValidator'] = new Date();
+    args.workspaceState['myHook'] = new Date();
 
 
     // ...

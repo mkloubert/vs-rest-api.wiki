@@ -52,3 +52,4 @@ Transfer-Encoding: chunked
 | Code | Description |
 | ---- | --------- |
 | `403` | User has no right to create a new file.  |
+| `404` | User has no write access.  |

@@ -52,7 +52,7 @@ Add a `deploy` section:
 | `hooks` | One or more hook to define. s. [[Hooks|settings_hooks]] |
 | `lang` | The ID of the language to use, like `en` or `de`, otherwise the editor's language is used. |
 | `openInBrowser` | Indicates if the root endpoint should be opened in browser after host has been started or not. Default: `(false)` |
-| `port` | The TCP port the HTTP server should listen on. Default: `1781` |
+| `port` | The TCP port the HTTP server should listen on. If this value is an objects, its property will be used as machine names by using the property values as ports, like `{ "MACHINE_1": 1781, "MACHINE_2": 1782 }`. Default: `1781` |
 | `preparer` | The path to a script that can be used for preparing user objects before they are used in an API. s. [[Preparers|settings_preparers]] |
 | `realm` | The name of the realm for the [basic authentification](https://en.wikipedia.org/wiki/Basic_access_authentication). Default: `REST API for Visual Studio Code (vs-rest-api)` |
 | `showPopupOnSuccess` | Indicates if an info popup / notification should be displayed after a successful start / stop of the API host. Default: `8true)` |

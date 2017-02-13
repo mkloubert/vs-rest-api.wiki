@@ -51,5 +51,5 @@ Transfer-Encoding: chunked
 
 | Code | Description |
 | ---- | --------- |
-| `404` | User has no right to create or save files.  |
+| `403` | User has no right to create or save files.  |
 

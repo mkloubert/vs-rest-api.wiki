@@ -51,5 +51,5 @@ Transfer-Encoding: chunked
 
 | Code | Description |
 | ---- | --------- |
-| `403` | File does not exist.  |
-| `404` | User has no right to create a new file.  |
+| `403` | User has no right to create a new file.  |
+| `404` | File does not exist.  |

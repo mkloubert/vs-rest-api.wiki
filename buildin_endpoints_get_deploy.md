@@ -20,7 +20,8 @@ Possible response:
     "data": [
         {
             "name": "My SFTP target",
-            "type": "sftp"
+            "type": "sftp",
+            "description": "A description for this target"
         }
     ]
 }

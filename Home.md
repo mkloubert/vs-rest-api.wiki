@@ -80,6 +80,7 @@ Add a `deploy` section:
 | `canClose` | Defines if account is able to close editor tabs or not. Default: `(false)` |
 | `canCreate` | Defines if account is able to create things like output channels or not. Default: `(false)` |
 | `canDelete` | Defines if account is able to activate extensions or not. Default: `(false)` |
+| `canDeploy` | Defines if account is able to deploy files or not. Default: `(false)` |
 | `canExecute` | Defines if account is able to execute commands or not. Default: `(false)` |
 | `canOpen` | Defines if account is able to open an editor tab in VS Code or not. Default: `(false)` |
 | `canWrite` | Defines if account has write access or not. Default: `(false)` |
@@ -104,6 +105,7 @@ Add a `deploy` section:
 | [/api/appglobals](#apiappglobals-) | Accesses permanent data for all users outside the current workspace.  |
 | [/api/appstate](#apiappstate-) | Accesses permanent data for the current user / guest outside the current workspace.  |
 | [/api/commands](#apicommands-) | Accesses commands.  |
+| [/api/deploy](#apideploy-) | Accesses features to deploy files.  |
 | [/api/editor](#apieditor-) | Accesses resources of the active editor (tab).  |
 | [/api/editors](#apieditors-) | Accesses resources of all opened editors.  |
 | [/api/extensions](#apiextensions-) | Accesses resources of all known extensions.  |
@@ -144,6 +146,14 @@ Accesses commands.
 | ---- | --------- | --------- |
 | GET | [[/api/commands|buildin_endpoints_get_commands]] | Gets a list of available commands. |
 | POST | [[/api/commands/{command}|buildin_endpoints_post_commands_command]] | Executes a command. |
+
+#### /api/deploy [[&uarr;](#build-in-endpoints-)]
+
+Accesses features to deploy files.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| POST | [[/api/deploy/{file}|buildin_endpoints_post_deploy_file]] | Deploys a file. |
 
 #### /api/editor [[&uarr;](#build-in-endpoints-)]
 

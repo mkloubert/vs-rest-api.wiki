@@ -9,7 +9,12 @@ This endpoint requires `extension.deploy.filesTo` command, as available in [vs-d
 ## Example
 
 ```http
-POST /api/editor/test.html
+POST /api/deploy/test.html
+
+[
+   "The name of my FIRST target to deploy to",
+   "The name of my 2nd target to deploy to"
+]
 ```
 
 Possible response:

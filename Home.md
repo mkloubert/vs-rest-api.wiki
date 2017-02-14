@@ -153,6 +153,7 @@ Accesses features to deploy files.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
+| GET | [[/api/deploy|buildin_endpoints_get_deploy]] | Returns a list of all deploy targets. |
 | POST | [[/api/deploy/{file}|buildin_endpoints_post_deploy_file]] | Deploys a file. |
 
 #### /api/editor [[&uarr;](#build-in-endpoints-)]

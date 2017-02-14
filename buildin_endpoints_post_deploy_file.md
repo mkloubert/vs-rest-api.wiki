@@ -4,6 +4,8 @@
 
 Deploys a file.
 
+This endpoint requires `extension.deploy.filesTo` command, as available in [vs-deploy](https://github.com/mkloubert/vs-deploy) extension.
+
 [canDeploy](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#candeploy) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
 
 ## Example

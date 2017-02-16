@@ -288,7 +288,7 @@ The `./my-endpoint.js` must contain a public function with the name of the curre
 
 For example if you want to make a simple `GET` request
 
-```
+```http
 GET /api/myendpoint
 ```
 

@@ -4,6 +4,8 @@
 
 Gets a list of all cron jobs.
 
+This endpoint requires `extension.cronJons.getJobs` command, as available in [vs-cron](https://github.com/mkloubert/vs-cron) extension.
+
 ## Example
 
 Request:

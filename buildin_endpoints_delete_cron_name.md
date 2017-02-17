@@ -1,0 +1,78 @@
+[[Home]] >> [[Build-in endpoints|Home#build-in-endpoints-]] >> [DELETE] /api/cron(/{name})
+
+# [DELETE] /api/cron(/{name})
+
+Stops a cron job.
+
+## Examples
+
+### Stop specific job
+
+Request:
+
+```http
+DELETE /api/cron/My%20job
+```
+
+Possible response:
+
+```http
+Content-type: application/json; charset=utf-8
+Content-encoding: gzip
+X-Vscode-Restapi: 1.0.0
+Date: Fri, 10 Feb 2017 15:47:35 GMT
+Connection: keep-alive
+Transfer-Encoding: chunked
+
+{
+    "code": 0,
+    "data": [
+        {
+            "description": "A cron job",
+            "detail": "I haved been executed 5979 times",
+            "isRunning": false,
+            "name": "My job",
+            "path": "/api/cron/My%20job"
+        }
+    ]
+}
+```
+
+### Stop all jobs
+
+Request:
+
+```http
+DELETE /api/cron
+```
+
+Possible response:
+
+```http
+Content-type: application/json; charset=utf-8
+Content-encoding: gzip
+X-Vscode-Restapi: 1.0.0
+Date: Fri, 10 Feb 2017 15:47:35 GMT
+Connection: keep-alive
+Transfer-Encoding: chunked
+
+{
+    "code": 0,
+    "data": [
+        {
+            "description": "A cron job",
+            "detail": "I haved been executed 5979 times",
+            "isRunning": false,
+            "name": "My job",
+            "path": "/api/cron/My%20job"
+        }
+    ]
+}
+```
+
+## Other responses:
+
+| Code | Description |
+| ---- | --------- |
+| `403` | User has no right to stop cron jobs.  |
+| `404` | Cron job not found.  |

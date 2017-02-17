@@ -4,6 +4,8 @@
 
 Stops a cron job.
 
+This endpoint requires `extension.cronJons.getJobs` and/or `extension.cronJons.stopJobsByName` commands, as available in [vs-cron](https://github.com/mkloubert/vs-cron) extension, and [canActivate](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#canactivate) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
+
 ## Examples
 
 ### Stop specific job

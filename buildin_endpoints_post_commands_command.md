@@ -68,4 +68,4 @@ Transfer-Encoding: chunked
 | Code | Description |
 | ---- | --------- |
 | `403` | User has no right to execute commands.  |
-| `404` | File not found.  |
+| `404` | Command not found.  |

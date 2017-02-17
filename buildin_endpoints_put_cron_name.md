@@ -76,3 +76,4 @@ Transfer-Encoding: chunked
 | ---- | --------- |
 | `403` | User has no right to start cron jobs.  |
 | `404` | Cron job not found.  |
+| `410` | `extension.cronJons.getJobs` and/or `extension.cronJons.restartJobsByName` commands not found. s. [vs-cron](https://github.com/mkloubert/vs-cron)  |

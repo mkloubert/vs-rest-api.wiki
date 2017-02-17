@@ -35,3 +35,9 @@ Transfer-Encoding: chunked
     ]
 }
 ```
+
+## Other responses
+
+| Code | Description |
+| ---- | --------- |
+| `410` | `extension.cronJons.getJobs` command not found. s. [vs-cron](https://github.com/mkloubert/vs-cron)  |

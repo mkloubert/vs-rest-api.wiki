@@ -156,6 +156,7 @@ Accesses cron jobs.
 | ---- | --------- | --------- |
 | DELETE | [[/api/cron(/{name})|buildin_endpoints_delete_cron_name]] | Stops a cron job. |
 | GET | [[/api/cron|buildin_endpoints_get_cron]] | Gets a list of all cron jobs. |
+| POST | [[/api/cron(/{name})|buildin_endpoints_post_cron_name]] | Starts a non-running cron job. |
 | PUT | [[/api/cron(/{name})|buildin_endpoints_put_cron_name]] | (Re-)Starts a cron job. |
 
 #### /api/deploy [[&uarr;](#build-in-endpoints-)]

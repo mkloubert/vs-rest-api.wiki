@@ -30,7 +30,7 @@ Transfer-Encoding: chunked
         {
             "description": "A cron job",
             "detail": "I haved been executed 5979 times",
-            "isRunning": false,
+            "isRunning": true,
             "name": "My job",
             "path": "/api/cron/My%20job"
         }
@@ -62,7 +62,7 @@ Transfer-Encoding: chunked
         {
             "description": "A cron job",
             "detail": "I haved been executed 5979 times",
-            "isRunning": false,
+            "isRunning": true,
             "name": "My job",
             "path": "/api/cron/My%20job"
         }

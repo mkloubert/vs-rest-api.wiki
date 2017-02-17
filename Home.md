@@ -105,6 +105,7 @@ Add a `deploy` section:
 | [/api/appglobals](#apiappglobals-) | Accesses permanent data for all users outside the current workspace.  |
 | [/api/appstate](#apiappstate-) | Accesses permanent data for the current user / guest outside the current workspace.  |
 | [/api/commands](#apicommands-) | Accesses commands.  |
+| [/api/cron](#apicron-) | Accesses cron jobs.  |
 | [/api/deploy](#apideploy-) | Accesses features to deploy files.  |
 | [/api/editor](#apieditor-) | Accesses resources of the active editor (tab).  |
 | [/api/editors](#apieditors-) | Accesses resources of all opened editors.  |
@@ -146,6 +147,16 @@ Accesses commands.
 | ---- | --------- | --------- |
 | GET | [[/api/commands|buildin_endpoints_get_commands]] | Gets a list of available commands. |
 | POST | [[/api/commands/{command}|buildin_endpoints_post_commands_command]] | Executes a command. |
+
+#### /api/cron [[&uarr;](#build-in-endpoints-)]
+
+Accesses cron jobs.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| DELETE | [[/api/cron(/{name})|buildin_endpoints_delete_cron_name]] | Stops a cron job. |
+| GET | [[/api/cron|buildin_endpoints_get_cron]] | Gets a list of all cron jobs. |
+| POST | [[/api/cron(/{name})|buildin_endpoints_post_cron_name]] | Starts a cron job. |
 
 #### /api/deploy [[&uarr;](#build-in-endpoints-)]
 

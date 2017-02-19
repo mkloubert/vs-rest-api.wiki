@@ -128,6 +128,8 @@ POST /api/whiteboard
 }
 ```
 
+Instead of using a [NewWhiteboardRevision](https://mkloubert.github.io/vs-rest-api/interfaces/_api_whiteboard_.newwhiteboardrevision.html) object, you can submit a JSON parsed string that is handled as `text/plain` `utf-8` encoded document.
+
 Possible response:
 
 ```http

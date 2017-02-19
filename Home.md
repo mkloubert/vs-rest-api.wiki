@@ -59,6 +59,7 @@ Add a `deploy` section:
 | `ssl` | [Settings](#ssl-) for setup secure HTTP. |
 | `users` | One or more [user](#users-and-guests-) to define. |
 | `validator` | A path to a script that validates the user / connection. s. [[Validators|settings_validators]] |
+| `whiteboard` | Settings for a virtual [[whiteboard|whiteboard]]. Default: `(true)` |
 | `withDot` | Show (directories) with leading '.' character all accounts or not. Default: `(false)` |
 
 #### SSL [[&uarr;](#settings-)]

@@ -29,6 +29,8 @@ Deletes the whiteboard and all its revisions.
 
 [canDelete](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#candelete) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
 
+#### Example
+
 ```http
 DELETE /api/whiteboard
 ```
@@ -45,6 +47,13 @@ X-Vscode-Restapi: 1.16.0
     "code": 0
 }
 ```
+
+#### Other responses
+
+| Code | Description |
+| ---- | --------- |
+| `403` | User has no right to delete the whiteboard.  |
+| `404` | Whiteboard is not available.  |
 
 ### GET /api/whiteboard(/revision)
 

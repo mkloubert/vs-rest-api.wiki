@@ -35,3 +35,7 @@ Transfer-Encoding: chunked
     }
 }
 ```
+
+| Code | Description |
+| ---- | --------- |
+| `403` | User has no right to save values.  |

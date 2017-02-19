@@ -27,7 +27,7 @@ A "whiteboard" is a virtual document that can be used to store information about
 
 Gets the current (or a specific) revision of the whiteboard.
 
-#### Get current revision
+#### Get current
 
 ```http
 GET /api/whiteboard
@@ -48,3 +48,28 @@ X-Vscode-Restapi-Title: My whiteboard
 
 This is a sample whiteboard document written in Markdown
 ```
+
+#### Get specific revision
+
+```http
+GET /api/whiteboard/3
+```
+
+Possible response:
+
+```http
+Connection: keep-alive
+Content-Type: text/markdown; charset=utf-8
+Date: 2017 Feb 19 18:04:18
+Transfer-Encoding: chunked
+X-Vscode-Restapi: 1.16.0
+X-Vscode-Restapi-Revision: 3
+X-Vscode-Restapi-Title: My whiteboard
+
+# My project
+
+This is a sample whiteboard document written in Markdown, Version 4
+```
+
+#### Other responses
+

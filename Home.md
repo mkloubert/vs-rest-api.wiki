@@ -118,6 +118,7 @@ Add a `deploy` section:
 | [/api/outputs](#apioutputs-) | Accesses resources of output channels handled by the extension.  |
 | [/api/popups](#apipopups-) | Accesses resources for handling popup messages.  |
 | [/api/state](#apistate-) | Accesses permanent data for the current user / guest.  |
+| [/api/whiteboard](#apiwhiteboard-) | Accesses resources for handling a virtual whiteboard.  |
 | [/api/workspace](#apiworkspace-) | Accesses or manipulates resources, like files or folders, inside the current workspace.  |
 
 #### /api/appglobals [[&uarr;](#build-in-endpoints-)]
@@ -263,6 +264,17 @@ Accesses permanent data for the current user / guest.
 | DELETE | [[/api/state/{name}|buildin_endpoints_delete_state_name]] | Deletes a value. |
 | GET | [[/api/state|buildin_endpoints_get_state_name]] | Returns all values. |
 | PUT | [[/api/state/{name}|buildin_endpoints_put_state_name]] | Saves a value. |
+
+#### /api/whiteboard [[&uarr;](#build-in-endpoints-)]
+
+Accesses resources for handling a virtual whiteboard.
+
+| Method | Path | Description |
+| ---- | --------- | --------- |
+| DELETE | [[/api/whiteboard|whiteboard#delete-apiwhiteboard]] | Deletes the whiteboard and all its revisions. |
+| GET | [[/api/whiteboard(/{revision})|whiteboard#get-apiwhiteboardrevision]] | Gets the current (or a specific) revision of the whiteboard. |
+| POST | [[/api/whiteboard|whiteboard#post-apiwhiteboard]] | Resets the whiteboard with a new document. |
+| PUT | [[/api/whiteboard|whiteboard#put-apiwhiteboard]] | Adds a new revision of a document to the whiteboard. |
 
 #### /api/workspace [[&uarr;](#build-in-endpoints-)]
 

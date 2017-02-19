@@ -109,3 +109,54 @@ This is a sample whiteboard document written in Markdown, Version 4
 | ---- | --------- |
 | `404` | Whiteboard is not available or there is currently no (mathcing) document available.  |
 
+### POST /api/whiteboard
+
+Resets the whiteboard with a new document.
+
+[canDelete](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#candelete) and [canWrite](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#canwrite) properties must be set to `(true)` for an user or guest in the settings to access the endpoint.
+
+#### Example
+
+```http
+POST /api/whiteboard
+
+{
+    "content": "IyBNeSBwcm9qZWN0XG5cblRoaXMgaXMgYSBzYW1wbGUgd2hpdGVib2FyZCBkb2N1bWVudCB3cml0dGVuIGluIE1hcmtkb3du",
+    "encoding": "utf8",
+    "mime": "text/markdown",
+    "title": "My whiteboard"
+}
+```
+
+Possible response:
+
+```http
+
+Connection: keep-alive
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: 2017 Feb 19 18:20:33
+Transfer-Encoding: chunked
+X-Vscode-Restapi: 1.16.0
+X-Vscode-Restapi-Revision: 0
+X-Vscode-Restapi-Title: My whiteboard
+
+{
+    "code": 0,
+    "data": {
+        "path": "/api/whiteboard/0",
+        "revision": 0,
+        "title": "My whiteboard",
+        "mime": "text/markdown",
+        "encoding": "utf-8",
+        "length": 72
+    }
+}
+```
+
+#### Other responses
+
+| Code | Description |
+| ---- | --------- |
+| `403` | User has no right to reset the whiteboard with new content.  |
+| `404` | Whiteboard is not available.  |

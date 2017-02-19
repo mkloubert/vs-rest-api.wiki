@@ -23,6 +23,29 @@ A "whiteboard" is a virtual document that can be used to store information about
 
 ## Endpoints
 
+### DELETE /api/whiteboard
+
+Deletes the whiteboard and all its revisions.
+
+[canDelete](https://mkloubert.github.io/vs-rest-api/interfaces/_contracts_.account.html#candelete) property must be set to `(true)` for an user or guest in the settings to access the endpoint.
+
+```http
+DELETE /api/whiteboard
+```
+
+Possible response:
+
+```http
+Connection: keep-alive
+Date: 2017 Feb 19 18:04:18
+Transfer-Encoding: chunked
+X-Vscode-Restapi: 1.16.0
+
+{
+    "code": 0
+}
+```
+
 ### GET /api/whiteboard(/revision)
 
 Gets the current (or a specific) revision of the whiteboard.

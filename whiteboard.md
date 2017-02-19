@@ -128,7 +128,7 @@ POST /api/whiteboard
 }
 ```
 
-Instead of using a [NewWhiteboardRevision](https://mkloubert.github.io/vs-rest-api/interfaces/_api_whiteboard_.newwhiteboardrevision.html) object, you can submit a JSON parsed string that is handled as `text/plain` `utf-8` encoded document.
+Instead of using a [NewWhiteboardRevision](https://mkloubert.github.io/vs-rest-api/interfaces/_api_whiteboard_.newwhiteboardrevision.html) object, which stores the content in [Base64](https://en.wikipedia.org/wiki/Base64) format, you can submit a JSON parsed string that is handled as `text/plain` `utf-8` encoded document.
 
 Possible response:
 
@@ -181,7 +181,7 @@ PUT /api/whiteboard
 }
 ```
 
-Instead of using a [NewWhiteboardRevision](https://mkloubert.github.io/vs-rest-api/interfaces/_api_whiteboard_.newwhiteboardrevision.html) object, you can submit a JSON parsed string that is handled as `text/plain` `utf-8` encoded document.
+Instead of using a [NewWhiteboardRevision](https://mkloubert.github.io/vs-rest-api/interfaces/_api_whiteboard_.newwhiteboardrevision.html) object, which stores the content in [Base64](https://en.wikipedia.org/wiki/Base64) format, you can submit a JSON parsed string that is handled as `text/plain` `utf-8` encoded document.
 
 Possible response:
 

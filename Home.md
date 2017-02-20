@@ -86,7 +86,7 @@ Add a `deploy` section:
 | `canExecute` | Defines if account is able to execute commands or not. Default: `(false)` |
 | `canOpen` | Defines if account is able to open an editor tab in VS Code or not. Default: `(false)` |
 | `canWrite` | Defines if account has write access or not. Default: `(false)` |
-| `customOnly` | Indicates if build-in endpoints are disabled fir that account or not. Default: `(false)` |
+| `customOnly` | Indicates if build-in endpoints are disabled for that account or not. Default: `(false)` |
 | `endpoints` | One or more endpoint(s) defined by [regular expressions](https://en.wikipedia.org/wiki/Regular_expression), which are available for the user / guest. |
 | `exclude` | One or more [glob pattern](https://github.com/isaacs/node-glob) that defines what files are NOT visible for this user / guest. |
 | `files` | One or more [glob pattern](https://github.com/isaacs/node-glob) that defines what files are visible for this user / guest. |

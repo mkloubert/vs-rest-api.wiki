@@ -107,7 +107,7 @@ This is a sample whiteboard document written in Markdown, Version 4
 
 | Code | Description |
 | ---- | --------- |
-| `404` | Whiteboard is not available or there is currently no (mathcing) document available.  |
+| `404` | Whiteboard is not available or there is currently no (matching) document available.  |
 
 ### POST /api/whiteboard
 

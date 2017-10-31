@@ -50,17 +50,17 @@ Add a `deploy` section:
 | `endpoints` | One or more [custom endpoints](#custom-endpoints-). |
 | `globals` | Global data for scripts, e.g. |
 | `guest` | [Settings](#users-and-guests-) for the guest account. This can also be a boolean value that indicates if the account should be active or not. Default: `(false)` |
-| `hooks` | One or more hook to define. s. [[Hooks|settings_hooks]] |
+| `hooks` | One or more hook to define. s. [[Hooks\|settings_hooks]] |
 | `lang` | The ID of the language to use, like `en` or `de`, otherwise the editor's language is used. |
 | `openInBrowser` | Indicates if the root endpoint should be opened in browser after host has been started or not. Default: `(false)` |
 | `port` | The TCP port the HTTP server should listen on. If this value is an objects, its property names will be used as machine names by using the property values as TCP port, like `{ "MACHINE_1": 1781, "MACHINE_2": 1782 }`. Default: `1781` |
-| `preparer` | The path to a script that can be used for preparing user objects before they are used in an API. s. [[Preparers|settings_preparers]] |
+| `preparer` | The path to a script that can be used for preparing user objects before they are used in an API. s. [[Preparers\|settings_preparers]] |
 | `realm` | The name of the realm for the [basic authentification](https://en.wikipedia.org/wiki/Basic_access_authentication). Default: `REST API for Visual Studio Code (vs-rest-api)` |
 | `showPopupOnSuccess` | Indicates if an info popup / notification should be displayed after a successful start / stop of the API host. Default: `8true)` |
 | `ssl` | [Settings](#ssl-) for setup secure HTTP. |
 | `users` | One or more [user](#users-and-guests-) to define. |
-| `validator` | A path to a script that validates the user / connection. s. [[Validators|settings_validators]] |
-| `whiteboard` | Settings for a virtual [[whiteboard|whiteboard]]. Default: `(true)` (whiteboard is active) |
+| `validator` | A path to a script that validates the user / connection. s. [[Validators\|settings_validators]] |
+| `whiteboard` | Settings for a virtual [[whiteboard\|whiteboard]]. Default: `(true)` (whiteboard is active) |
 | `withDot` | Show (directories) with leading '.' character all accounts or not. Default: `(false)` |
 
 #### SSL [[&uarr;](#settings-)]

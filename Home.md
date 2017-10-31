@@ -129,9 +129,9 @@ Accesses permanent data for all users outside the current workspace.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/appglobals/{name}|buildin_endpoints_delete_appglobals_name]] | Deletes a value. |
-| GET | [[/api/appglobals|buildin_endpoints_get_appglobals_name]] | Returns all values. |
-| PUT | [[/api/appglobals/{name}|buildin_endpoints_put_appglobals_name]] | Saves a value. |
+| DELETE | [[/api/appglobals/{name}\|buildin_endpoints_delete_appglobals_name]] | Deletes a value. |
+| GET | [[/api/appglobals\|buildin_endpoints_get_appglobals_name]] | Returns all values. |
+| PUT | [[/api/appglobals/{name}\|buildin_endpoints_put_appglobals_name]] | Saves a value. |
 
 #### /api/appstate [[&uarr;](#build-in-endpoints-)]
 
@@ -139,9 +139,9 @@ Accesses permanent data for the current user / guest outside the current workspa
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/appstate/{name}|buildin_endpoints_delete_appstate_name]] | Deletes a value. |
-| GET | [[/api/appstate|buildin_endpoints_get_appstate_name]] | Returns all values. |
-| PUT | [[/api/appstate/{name}|buildin_endpoints_put_appstate_name]] | Saves a value. |
+| DELETE | [[/api/appstate/{name}\|buildin_endpoints_delete_appstate_name]] | Deletes a value. |
+| GET | [[/api/appstate\|buildin_endpoints_get_appstate_name]] | Returns all values. |
+| PUT | [[/api/appstate/{name}\|buildin_endpoints_put_appstate_name]] | Saves a value. |
 
 #### /api/commands [[&uarr;](#build-in-endpoints-)]
 
@@ -149,8 +149,8 @@ Accesses commands.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| GET | [[/api/commands|buildin_endpoints_get_commands]] | Gets a list of available commands. |
-| POST | [[/api/commands/{command}|buildin_endpoints_post_commands_command]] | Executes a command. |
+| GET | [[/api/commands\|buildin_endpoints_get_commands]] | Gets a list of available commands. |
+| POST | [[/api/commands/{command}\|buildin_endpoints_post_commands_command]] | Executes a command. |
 
 #### /api/cron [[&uarr;](#build-in-endpoints-)]
 
@@ -158,10 +158,10 @@ Accesses cron jobs.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/cron(/{name})|buildin_endpoints_delete_cron_name]] | Stops a cron job. |
-| GET | [[/api/cron|buildin_endpoints_get_cron]] | Gets a list of all cron jobs. |
-| POST | [[/api/cron(/{name})|buildin_endpoints_post_cron_name]] | Starts a non-running cron job. |
-| PUT | [[/api/cron(/{name})|buildin_endpoints_put_cron_name]] | (Re-)Starts a cron job. |
+| DELETE | [[/api/cron(/{name})\|buildin_endpoints_delete_cron_name]] | Stops a cron job. |
+| GET | [[/api/cron\|buildin_endpoints_get_cron]] | Gets a list of all cron jobs. |
+| POST | [[/api/cron(/{name})\|buildin_endpoints_post_cron_name]] | Starts a non-running cron job. |
+| PUT | [[/api/cron(/{name})\|buildin_endpoints_put_cron_name]] | (Re-)Starts a cron job. |
 
 #### /api/deploy [[&uarr;](#build-in-endpoints-)]
 
@@ -169,8 +169,8 @@ Accesses features to deploy files.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| GET | [[/api/deploy|buildin_endpoints_get_deploy]] | Returns a list of all deploy targets. |
-| POST | [[/api/deploy/{file}|buildin_endpoints_post_deploy_file]] | Deploys a file. |
+| GET | [[/api/deploy\|buildin_endpoints_get_deploy]] | Returns a list of all deploy targets. |
+| POST | [[/api/deploy/{file}\|buildin_endpoints_post_deploy_file]] | Deploys a file. |
 
 #### /api/editor [[&uarr;](#build-in-endpoints-)]
 
@@ -178,11 +178,11 @@ Accesses resources of the active editor (tab).
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/editor|buildin_endpoints_delete_editor]] | Closes / hides the active editor (tab). |
-| GET | [[/api/editor|buildin_endpoints_get_editor]] | Gets the active editor. |
-| PATCH | [[/api/editor|buildin_endpoints_patch_editor]] | Updates the content of the active editor. |
-| POST | [[/api/editor(/{file})|buildin_endpoints_post_editor_file]] | Opens an empty tab or a tab for a file inside the workspace. |
-| PUT | [[/api/editor|buildin_endpoints_put_editor]] | Saves the "dirty" / unsaved content of the active editor (tab). |
+| DELETE | [[/api/editor\|buildin_endpoints_delete_editor]] | Closes / hides the active editor (tab). |
+| GET | [[/api/editor\|buildin_endpoints_get_editor]] | Gets the active editor. |
+| PATCH | [[/api/editor\|buildin_endpoints_patch_editor]] | Updates the content of the active editor. |
+| POST | [[/api/editor(/{file})\|buildin_endpoints_post_editor_file]] | Opens an empty tab or a tab for a file inside the workspace. |
+| PUT | [[/api/editor\|buildin_endpoints_put_editor]] | Saves the "dirty" / unsaved content of the active editor (tab). |
 
 #### /api/editors [[&uarr;](#build-in-endpoints-)]
 
@@ -190,11 +190,11 @@ Accesses resources of all opened editors.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/editors(/{id})|buildin_endpoints_delete_editors_id]] | Closes / hides an editor (tab). |
-| GET | [[/api/editors|buildin_endpoints_get_editors]] | Gets all opened editors. |
-| PATCH | [[/api/editors(/{id})|buildin_endpoints_patch_editors_id]] | Updates the content of an editor. |
-| POST | [[/api/editors(/{id})|buildin_endpoints_post_editors_id]] | Sets an editor (tab) on focus. |
-| PUT | [[/api/editors(/{id})|buildin_endpoints_put_editors_id]] | Saves the "dirty" / unsaved content of an editor (tab). |
+| DELETE | [[/api/editors(/{id})\|buildin_endpoints_delete_editors_id]] | Closes / hides an editor (tab). |
+| GET | [[/api/editors\|buildin_endpoints_get_editors]] | Gets all opened editors. |
+| PATCH | [[/api/editors(/{id})\|buildin_endpoints_patch_editors_id]] | Updates the content of an editor. |
+| POST | [[/api/editors(/{id})\|buildin_endpoints_post_editors_id]] | Sets an editor (tab) on focus. |
+| PUT | [[/api/editors(/{id})\|buildin_endpoints_put_editors_id]] | Saves the "dirty" / unsaved content of an editor (tab). |
 
 #### /api/extensions [[&uarr;](#build-in-endpoints-)]
 
@@ -202,8 +202,8 @@ Accesses resources of all known extensions.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| GET | [[/api/extensions|buildin_endpoints_get_extensions]] | Gets all known extensions. |
-| POST | [[/api/extensions/{id}|buildin_endpoints_post_extensions_id]] | Activates an extension. |
+| GET | [[/api/extensions\|buildin_endpoints_get_extensions]] | Gets all known extensions. |
+| POST | [[/api/extensions/{id}\|buildin_endpoints_post_extensions_id]] | Activates an extension. |
 
 #### /api/files [[&uarr;](#build-in-endpoints-)]
 
@@ -211,7 +211,7 @@ Accesses resources for handling file operations.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| POST | [[/api/files|buildin_endpoints_post_files]] | Searches for files inside the workspace. |
+| POST | [[/api/files\|buildin_endpoints_post_files]] | Searches for files inside the workspace. |
 
 #### /api/globals [[&uarr;](#build-in-endpoints-)]
 
@@ -219,15 +219,15 @@ Accesses permanent data for all users.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/globals/{name}|buildin_endpoints_delete_globals_name]] | Deletes a value. |
-| GET | [[/api/globals|buildin_endpoints_get_globals_name]] | Returns all values. |
-| PUT | [[/api/globals/{name}|buildin_endpoints_put_globals_name]] | Saves a value. |
+| DELETE | [[/api/globals/{name}\|buildin_endpoints_delete_globals_name]] | Deletes a value. |
+| GET | [[/api/globals\|buildin_endpoints_get_globals_name]] | Returns all values. |
+| PUT | [[/api/globals/{name}\|buildin_endpoints_put_globals_name]] | Saves a value. |
 
 #### /api/html [[&uarr;](#build-in-endpoints-)]
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| POST | [[/api/html|buildin_endpoints_post_html]] | Opens a new HTML document (tab) in editor. |
+| POST | [[/api/html\|buildin_endpoints_post_html]] | Opens a new HTML document (tab) in editor. |
 
 #### /api/languages [[&uarr;](#build-in-endpoints-)]
 
@@ -235,7 +235,7 @@ Accesses resources of all known languages.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| GET | [[/api/languages|buildin_endpoints_get_languages]] | Lists all known languages. |
+| GET | [[/api/languages\|buildin_endpoints_get_languages]] | Lists all known languages. |
 
 #### /api/outputs [[&uarr;](#build-in-endpoints-)]
 
@@ -243,11 +243,11 @@ Accesses resources of output channels handled by the extension.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/outputs/{id}|buildin_endpoints_delete_outputs_id]] | Deletes an output channel. |
-| GET | [[/api/outputs|buildin_endpoints_get_outputs]] | Gets all output channels handled by the extension. |
-| POST | [[/api/outputs/{name}|buildin_endpoints_post_outputs_name]] | Creates a new output channel. |
-| PATCH | [[/api/outputs/{id}|buildin_endpoints_patch_outputs_id]] | Overwrites the content of an output channel. |
-| PUT | [[/api/outputs/{id}|buildin_endpoints_put_outputs_id]] | Appends content to an output channel. |
+| DELETE | [[/api/outputs/{id}\|buildin_endpoints_delete_outputs_id]] | Deletes an output channel. |
+| GET | [[/api/outputs\|buildin_endpoints_get_outputs]] | Gets all output channels handled by the extension. |
+| POST | [[/api/outputs/{name}\|buildin_endpoints_post_outputs_name]] | Creates a new output channel. |
+| PATCH | [[/api/outputs/{id}\|buildin_endpoints_patch_outputs_id]] | Overwrites the content of an output channel. |
+| PUT | [[/api/outputs/{id}\|buildin_endpoints_put_outputs_id]] | Appends content to an output channel. |
 
 #### /api/popups [[&uarr;](#build-in-endpoints-)]
 
@@ -255,7 +255,7 @@ Accesses resources for handling popup messages.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| POST | [[/api/popups|buildin_endpoints_post_popups]] | Shows a popup in the editor. |
+| POST | [[/api/popups\|buildin_endpoints_post_popups]] | Shows a popup in the editor. |
 
 #### /api/state [[&uarr;](#build-in-endpoints-)]
 
@@ -263,9 +263,9 @@ Accesses permanent data for the current user / guest.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/state/{name}|buildin_endpoints_delete_state_name]] | Deletes a value. |
-| GET | [[/api/state|buildin_endpoints_get_state_name]] | Returns all values. |
-| PUT | [[/api/state/{name}|buildin_endpoints_put_state_name]] | Saves a value. |
+| DELETE | [[/api/state/{name}\|buildin_endpoints_delete_state_name]] | Deletes a value. |
+| GET | [[/api/state\|buildin_endpoints_get_state_name]] | Returns all values. |
+| PUT | [[/api/state/{name}\|buildin_endpoints_put_state_name]] | Saves a value. |
 
 #### /api/whiteboard [[&uarr;](#build-in-endpoints-)]
 
@@ -273,10 +273,10 @@ Accesses resources for handling a virtual whiteboard.
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/whiteboard|whiteboard#delete-apiwhiteboard]] | Deletes the whiteboard and all its revisions. |
-| GET | [[/api/whiteboard(/{revision})|whiteboard#get-apiwhiteboardrevision]] | Gets the current (or a specific) revision of the whiteboard. |
-| POST | [[/api/whiteboard|whiteboard#post-apiwhiteboard]] | Resets the whiteboard with a new document. |
-| PUT | [[/api/whiteboard|whiteboard#put-apiwhiteboard]] | Adds a new revision of a document to the whiteboard. |
+| DELETE | [[/api/whiteboard\|whiteboard#delete-apiwhiteboard]] | Deletes the whiteboard and all its revisions. |
+| GET | [[/api/whiteboard(/{revision})\|whiteboard#get-apiwhiteboardrevision]] | Gets the current (or a specific) revision of the whiteboard. |
+| POST | [[/api/whiteboard\|whiteboard#post-apiwhiteboard]] | Resets the whiteboard with a new document. |
+| PUT | [[/api/whiteboard\|whiteboard#put-apiwhiteboard]] | Adds a new revision of a document to the whiteboard. |
 
 #### /api/workspace [[&uarr;](#build-in-endpoints-)]
 
@@ -284,11 +284,11 @@ Accesses or manipulates resources, like files or folders, inside the current wor
 
 | Method | Path | Description |
 | ---- | --------- | --------- |
-| DELETE | [[/api/workspace/{path}|buildin_endpoints_delete_workspace_path]] | Deletes a file or folder inside the workspace. |
-| GET | [[/api/workspace(/{path})|buildin_endpoints_get_workspace_path]] | Lists a directory or returns the content of a file inside the workspace. |
-| PATCH | [[/api/workspace/{path}|buildin_endpoints_patch_workspace_path]] | Updates an existing file inside the workspace. |
-| POST | [[/api/workspace/{path}|buildin_endpoints_post_workspace_path]] | Creates a new file inside the workspace. |
-| PUT | [[/api/workspace/{path}|buildin_endpoints_put_workspace_path]] | Saves the submitted content to a file inside the workspace. |
+| DELETE | [[/api/workspace/{path}\|buildin_endpoints_delete_workspace_path]] | Deletes a file or folder inside the workspace. |
+| GET | [[/api/workspace(/{path})\|buildin_endpoints_get_workspace_path]] | Lists a directory or returns the content of a file inside the workspace. |
+| PATCH | [[/api/workspace/{path}\|buildin_endpoints_patch_workspace_path]] | Updates an existing file inside the workspace. |
+| POST | [[/api/workspace/{path}\|buildin_endpoints_post_workspace_path]] | Creates a new file inside the workspace. |
+| PUT | [[/api/workspace/{path}\|buildin_endpoints_put_workspace_path]] | Saves the submitted content to a file inside the workspace. |
 
 ### Custom endpoints [[&uarr;](#how-to-use-)]
 
